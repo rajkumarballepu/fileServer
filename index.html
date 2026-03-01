@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Files Server</title>
+</head>
+<body>
+    Welcome to the Files Server! You can access your files here.
+    <form method="post" onsubmit="uploadFiles(event)" enctype="multipart/form-data">
+        <input type="file" name="upload_files" id="" multiple>
+        <button type="submit">Upload</button>
+    </form>
+
+    <div class="flies">
+        <h2>Files:</h2>
+        <ul id="fileList">
+
+        </ul>
+    </div>
+
+    <script src="/js/script.js"></script>
+</body>
+</html>
